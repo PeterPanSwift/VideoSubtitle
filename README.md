@@ -11,6 +11,8 @@ A SwiftUI video player for iPhone, iPad, and Mac that plays local videos with SR
 <a id="english"></a>
 ## English
 
+> **Download:** grab the notarized macOS app from the [latest release](https://github.com/PeterPanSwift/VideoSubtitle/releases/latest) — unzip and drag it to Applications. For iPhone/iPad, build from source with Xcode.
+
 ### Features
 
 - **Video playback** — pick any local video (MP4, MOV, …) with the file picker and play it with AVPlayer.
@@ -45,6 +47,8 @@ A SwiftUI video player for iPhone, iPad, and Mac that plays local videos with SR
 
 <a id="中文說明"></a>
 ## 中文說明
+
+> **下載：**到[最新版本](https://github.com/PeterPanSwift/VideoSubtitle/releases/latest)下載已通過 Apple 公證的 macOS App，解壓縮後拖進「應用程式」即可使用；iPhone／iPad 請用 Xcode 從原始碼建置。
 
 ### 功能
 
